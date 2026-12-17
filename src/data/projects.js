@@ -13,8 +13,8 @@ export const projects = [
       'Appointment status tracking.',
       'Responsive interface.',
     ],
-    github: '',
-    live: '',
+    github: 'https://github.com/Sahirmasoodi/carePlus',
+    live: 'https://docprescripto.netlify.app',
     featured: true,
   },
   {
@@ -30,8 +30,8 @@ export const projects = [
       'Adjustable animation speed.',
       'Real-time sorting animations.',
     ],
-    github: '',
-    live: '',
+    github: 'https://github.com/Sahirmasoodi/sortnova',
+    live: 'https://sahirmasoodi.github.io/sortnova/',
     featured: true,
   },
 ]
